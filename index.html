@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GOTOVO — Кафе • Доставка, Курчатов</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Golos+Text:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Unbounded:wght@600;800&family=Golos+Text:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
 <style>
 :root{--bg:#141211;--card:#1c1917;--line:#3a332d;--fire:#f2561d;--red:#d6232a;--gold:#f3e6c8;--mut:#9c9084;
 --d:'Oswald','Arial Narrow',Impact,sans-serif;--b:'Golos Text','Segoe UI',system-ui,sans-serif}
@@ -252,6 +252,41 @@ footer{border-top:1px solid var(--hair);background:linear-gradient(180deg,#0b0b0
 footer a{border-bottom:1px solid rgba(255,255,255,.25)}
 footer h4{color:#f6ecd6}
 @media(max-width:480px){.hero{padding:30px 0 40px}.hpanel{padding:20px}.pill{font-size:12.5px;padding:0 13px}.hero h1{font-size:clamp(64px,19vw,110px)}}
+
+/* ===== Hero typography & panel polish ===== */
+.hero h1{letter-spacing:.012em;text-shadow:2px 2px 0 #ff4a2a,4px 4px 0 #d12a1f,6px 6px 0 #8a1a14}
+.hero .sl{font:italic 600 clamp(24px,3vw,34px)/1.15 'Playfair Display',Georgia,serif;text-transform:none;letter-spacing:.005em;color:var(--gold);margin:22px 0 28px}
+.hero .sl em{font-style:italic;color:var(--amber)}
+.btn.p::after{content:"→";margin-left:10px;font-weight:700;transition:transform .15s}
+.btn.p:hover::after{transform:translateX(3px)}
+.hpanel{padding:26px 26px 22px;border:1px solid transparent;background:linear-gradient(180deg,#15151a,#0e0e12) padding-box,linear-gradient(150deg,rgba(255,122,0,.75),rgba(255,255,255,.1) 38%,rgba(255,255,255,.04) 70%,rgba(255,59,31,.4)) border-box;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 60px rgba(255,59,31,.08)}
+.hpanel::before{right:0;top:0;left:auto;width:170px;height:170px;border-radius:0;background:radial-gradient(circle,rgba(255,122,0,.55) 1.3px,transparent 1.9px) 0 0/11px 11px;-webkit-mask-image:radial-gradient(circle at 100% 0,#000,transparent 70%);mask-image:radial-gradient(circle at 100% 0,#000,transparent 70%);opacity:.7}
+.hp-k{display:flex;align-items:center;gap:10px;color:var(--amber)}
+.hp-k::before{content:"";width:22px;height:2px;background:var(--fire)}
+.hp-t{font-size:clamp(28px,8.4vw,40px);white-space:nowrap;margin:14px 0 16px;color:#f6ecd6;letter-spacing:.02em}
+.hp-t em{color:var(--amber);margin:0 .22em;font-weight:500}
+.hp-s{display:inline-flex;padding:8px 14px 8px 12px;border-radius:999px;background:rgba(76,212,126,.1);border:1px solid rgba(76,212,126,.32);color:#c9f5d9;font-weight:600;font-size:13px}
+.hp-s.off{background:rgba(255,59,31,.1);border-color:rgba(255,90,31,.4);color:#ffd2c7}
+.hp-r{margin-top:18px;padding-top:16px}
+.hp-r small{color:var(--amber);opacity:.85}
+
+/* ===== Hero v3: wide display type, gradient logo, food art ===== */
+.hero h1{font:800 clamp(44px,10.5vw,118px)/.95 'Unbounded','Arial Black',sans-serif;letter-spacing:-.02em;text-transform:uppercase;background:linear-gradient(100deg,#ffd27a,#ff8a2a 38%,#ff5a1f 68%,#ff3b1f);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;overflow:visible;padding:0 6px 12px 0;filter:drop-shadow(0 5px 0 #6e130d) drop-shadow(0 16px 28px rgba(255,59,31,.3))}
+.hero h1.split{background:none}
+.hero h1 .ch{background:linear-gradient(100deg,#ffd27a,#ff8a2a 38%,#ff5a1f 68%,#ff3b1f);background-size:600% 100%;background-position:calc(var(--i)*20%) 0;-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sl{font:600 clamp(12px,1.6vw,16px)/1.4 'Unbounded','Arial',sans-serif;text-transform:uppercase;letter-spacing:.16em;color:var(--gold);margin:20px 0 28px}
+.hero .sl em{font-style:normal;color:var(--amber)}
+.hr{display:grid;min-width:0}
+.art{position:relative;height:330px;margin-bottom:-34px;z-index:0}
+.burst{position:absolute;left:50%;top:0;width:min(290px,86%);aspect-ratio:1;transform:translateX(-50%);background:radial-gradient(circle,#ffb020 0,#ff5a1f 55%,#c9261f 100%);clip-path:polygon(50% 0,58% 13%,73% 6%,74% 22%,92% 21%,86% 36%,100% 44%,88% 56%,96% 72%,80% 74%,78% 92%,62% 84%,50% 100%,38% 84%,22% 92%,20% 74%,4% 72%,12% 56%,0 44%,14% 36%,8% 21%,26% 22%,27% 6%,42% 14%);opacity:.9}
+.art svg{position:absolute;overflow:visible}
+.bgr{left:11%;top:22px;width:78%;filter:drop-shadow(0 18px 22px rgba(0,0,0,.55));animation:fl 6s ease-in-out infinite}
+.pz{left:-2px;bottom:62px;width:26%;max-width:104px;--r:-14deg;transform:rotate(var(--r));filter:drop-shadow(0 10px 12px rgba(0,0,0,.5));animation:fl 5s ease-in-out infinite}
+.mk{left:6%;top:6px;width:19%;max-width:76px;--r:10deg;transform:rotate(var(--r));filter:drop-shadow(0 8px 10px rgba(0,0,0,.5));animation:fl 5.5s ease-in-out -2s infinite}
+.stk{position:absolute;right:2%;top:12px;transform:rotate(9deg);background:#f6ecd6;color:#0b0b0d;font:800 13px 'Unbounded','Arial Black',sans-serif;text-transform:uppercase;padding:9px 12px;border:3px solid #0b0b0d;box-shadow:3px 3px 0 var(--fire)}
+@keyframes fl{50%{transform:translateY(-9px) rotate(var(--r,0deg))}}
+.hpanel{position:relative;z-index:1}
+@media(max-width:480px){.hero h1{font-size:clamp(46px,15.5vw,80px)}.art{height:270px;margin-bottom:-30px}.pz{bottom:50px}.stk{font-size:11px;padding:7px 10px}}
 </style>
 </head>
 <body>
@@ -259,10 +294,15 @@ footer h4{color:#f6ecd6}
 <header class="hero"><div class="wrap hg"><div class="hl">
   <p class="kick">Кафе • Доставка · Курчатов</p>
   <h1>GOTOVO</h1>
-  <p class="sl">Быстро. Вкусно. Сочно.</p>
+  <p class="sl">Быстро. <em>Вкусно.</em> Сочно.</p>
   <div class="cta"><a class="btn p" href="#menu">Смотреть меню</a><a class="btn g" href="#menu" data-c="sets">Сеты и Комбо</a></div>
   <div class="pills"><span class="pill hot">Доставка 11:00–23:00</span><span class="pill">ул. Олимпийская, 19А</span><a class="pill" href="https://instagram.com/gotovo_kurchatov" target="_blank" rel="noopener">@gotovo_kurchatov</a><a class="pill" href="tel:+77053422726">8-705-342-27-26</a></div>
-</div><aside class="hpanel"><span class="hp-k">Режим доставки</span><b class="hp-t">11:00<em>—</em>23:00</b><p class="hp-s" id="st"><i></i><span>Проверяем время…</span></p><div class="hp-r"><small>Адрес</small>Курчатов, ул. Олимпийская, 19А</div><div class="hp-r"><small>Как заказать</small>Через сайт в WhatsApp или по телефону</div></aside></div></header>
+</div><div class="hr"><div class="art" aria-hidden="true"><div class="burst"></div>
+<svg class="bgr" viewBox="0 0 300 250" fill="none" stroke="#0b0b0d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M40 198h220v8c0 20-14 30-34 30H74c-20 0-34-10-34-30z" fill="#e8942a"/><rect x="32" y="160" width="236" height="36" rx="18" fill="#5a2a14"/><path d="M34 146h232l-14 18-20-12-18 28-20-28H64l-16 18z" fill="#ffc933"/><rect x="36" y="130" width="228" height="18" rx="9" fill="#e5262b"/><path d="M30 120q15-16 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0v14H30z" fill="#6fbf3a"/><path d="M38 112C38 54 88 20 150 20s112 34 112 92z" fill="#e8942a"/><path d="M66 70c10-22 36-34 62-36" stroke="#ffd27a" stroke-width="9"/><g fill="#f6ecd6" stroke-width="2.5"><ellipse cx="120" cy="58" rx="7" ry="4" transform="rotate(-20 120 58)"/><ellipse cx="160" cy="46" rx="7" ry="4" transform="rotate(10 160 46)"/><ellipse cx="196" cy="68" rx="7" ry="4" transform="rotate(30 196 68)"/><ellipse cx="148" cy="84" rx="7" ry="4"/><ellipse cx="102" cy="90" rx="7" ry="4" transform="rotate(-30 102 90)"/><ellipse cx="226" cy="92" rx="7" ry="4" transform="rotate(20 226 92)"/></g></svg>
+<svg class="pz" viewBox="0 0 120 120" fill="none" stroke="#0b0b0d" stroke-width="5" stroke-linejoin="round"><path d="M8 30Q60 6 112 30L60 114z" fill="#ffc933"/><path d="M8 30Q60 6 112 30l-5 12Q60 20 13 42z" fill="#e8942a"/><g fill="#d6232a" stroke-width="3"><circle cx="46" cy="56" r="9"/><circle cx="74" cy="52" r="9"/><circle cx="60" cy="82" r="8"/></g></svg>
+<svg class="mk" viewBox="0 0 100 100" fill="none" stroke="#0b0b0d" stroke-width="5"><circle cx="50" cy="50" r="42" fill="#1c1c1c"/><circle cx="50" cy="50" r="31" fill="#f6ecd6"/><circle cx="50" cy="50" r="15" fill="#ff7a45"/><path d="M42 44q6-6 14-2" stroke="#ffd2b8" stroke-width="3"/></svg>
+<span class="stk">Сочно!</span></div>
+<aside class="hpanel"><span class="hp-k">Режим доставки</span><b class="hp-t">11:00<em>—</em>23:00</b><p class="hp-s" id="st"><i></i><span>Проверяем время…</span></p><div class="hp-r"><small>Адрес</small>Курчатов, ул. Олимпийская, 19А</div><div class="hp-r"><small>Как заказать</small>Через сайт в WhatsApp или по телефону</div></aside></div></div></header>
 
 <div class="bar" id="menu"><div class="wrap">
   <input class="search" id="q" type="search" placeholder="Поиск по названию и составу: лосось, бекон, пепперони…" aria-label="Поиск по меню">
@@ -459,11 +499,11 @@ function pulse(s,c){if(lastS!==null&&s!==lastS&&c>0&&GS()){gsap.fromTo("#fab",{s
 function fly(from){if(!GS())return;const a=from.getBoundingClientRect(),f=$("#fab").getBoundingClientRect();const d=document.createElement("i");d.className="dot";document.body.appendChild(d);gsap.set(d,{x:a.left+a.width/2-8,y:a.top+a.height/2-8});gsap.to(d,{x:f.left+f.width/2-8,y:innerHeight-46,scale:.5,duration:.3,ease:"power2.in",onComplete:()=>d.remove()})}
 function toTop(){const y=$(".tick").offsetHeight+$(".hero").offsetHeight;if(scrollY>y)lenis?lenis.scrollTo(y,{immediate:true}):scrollTo(0,y)}
 function heroIn(){
-  const h=$(".hero h1");h.setAttribute("aria-label",h.textContent);h.innerHTML=[...h.textContent].map(c=>`<span class="ch" aria-hidden="true">${c}</span>`).join("");
+  const h=$(".hero h1");h.setAttribute("aria-label",h.textContent);h.innerHTML=[...h.textContent].map((c,k)=>`<span class="ch" style="--i:${k}" aria-hidden="true">${c}</span>`).join("");h.classList.add("split");
   gsap.timeline({defaults:{ease:"power3.out"}})
    .from(".tick",{yPercent:-100,duration:.2})
    .from(".ch",{yPercent:110,opacity:0,stagger:.05,duration:.3},"-=.05")
-   .from(".hpanel",{y:24,opacity:0,duration:.3},"-=.3")
+   .from(".art",{scale:.88,opacity:0,duration:.3},"-=.3").from(".hpanel",{y:24,opacity:0,duration:.3},"-=.2")
    .from(".sl",{x:-24,opacity:0,duration:.3},"-=.25")
    .from(".cta .btn",{y:16,opacity:0,stagger:.06,duration:.2},"-=.2")
    .from(".pills .pill",{y:12,opacity:0,stagger:.05,duration:.2},"-=.1");
@@ -522,7 +562,7 @@ $("#cpn").onclick=$("#cp").onclick=e=>{e.preventDefault();copy("8-705-342-27-26"
 
 (()=>{const w=["Быстро","Вкусно","Сочно","Доставка 11:00–23:00","Курчатов","Кафе • Доставка"],g=w.map(x=>`<b>${x}</b>`).join("").repeat(3);$(".trk").innerHTML=`<span>${g}</span><span>${g}</span>`})();
 function openNow(){const p=new Intl.DateTimeFormat("ru",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Almaty"}).format(new Date()).split(":").map(Number),m=(p[0]%24)*60+p[1];return m>=660&&m<1380}
-{const o=openNow(),st=$("#st");st.classList.toggle("off",!o);st.lastElementChild.textContent=o?"Сейчас открыто · принимаем заказы":"Сейчас закрыто · можно оформить предзаказ"}
+{const o=openNow(),st=$("#st");st.classList.toggle("off",!o);st.lastElementChild.textContent=o?"Открыто · принимаем заказы":"Закрыто · доступен предзаказ"}
 tabs();render();
 Object.keys(cart).forEach(n=>{if(!byName(n))delete cart[n]});upd();if(GS())heroIn();
 </script>
